@@ -1,24 +1,38 @@
-![orealis — Kotlin и Java для Minecraft](assets/terminal.png)
+<img src="./assets/orealizz.svg" alt="orealizz · Minecraft · Kotlin и Java" width="100%">
 
-Пишу плагины для Minecraft. В **AdrenalinGUI** собираю меню из символьных раскладок, а в **FunLibrary** выношу код, который нужен сразу нескольким плагинам.
+Пишу серверные плагины для Minecraft. Люблю, когда по коду сразу видно, как будет выглядеть меню или что игрок получит в инвентарь.
 
-### 🧩 Мои проекты
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Проект | Что внутри |
-| --- | --- |
-| [FunLibrary](https://github.com/orealizz/FunLibrary) | Конфиги, команды, базы данных, создание предметов и сущностей для Paper 26.3 |
-| [AdrenalinGUI](https://github.com/orealizz/AdrenalinGUI) | Kotlin DSL для меню на Paper 1.21.11. Именованные страницы, кэширование и обработка кликов |
+### 🧰 [FunLibrary](https://github.com/orealizz/FunLibrary)
 
-[Примеры FunLibrary](https://github.com/orealizz/FunLibrary/tree/master/docs) · [Документация AdrenalinGUI](https://github.com/orealizz/AdrenalinGUI/blob/main/README.ru.md) · [Скачать AdrenalinGUI](https://github.com/orealizz/AdrenalinGUI/releases)
+Собрал то, что постоянно нужно в плагинах для Paper. От создания предметов и спавна мобов до конфигов и запросов к БД.
 
-### 🛠 Стек
+[Предметы](https://github.com/orealizz/FunLibrary/blob/master/docs/items.md) · [Сущности](https://github.com/orealizz/FunLibrary/blob/master/docs/entity.md) · [Все примеры](https://github.com/orealizz/FunLibrary/tree/master/docs)
 
-`Kotlin` `Java` `Paper` `Adventure` `Gradle` `Maven`
+</td>
+<td width="50%" valign="top">
 
-<details>
-<summary>Форки</summary>
+### 🧩 [AdrenalinGUI](https://github.com/orealizz/AdrenalinGUI)
 
-- [Saphire](https://github.com/orealizz/Saphire) — форк серверного ядра Leaf
-- [DeltaClient](https://github.com/orealizz/DeltaClient) — форк CollapseLoader/DeltaClient
+Рисую меню символами и назначаю каждому свою кнопку. В одном окне можно переключать страницы и обновлять предметы под игрока.
 
-</details>
+[Как собрать меню](https://github.com/orealizz/AdrenalinGUI/blob/main/README.ru.md) · [Релизы](https://github.com/orealizz/AdrenalinGUI/releases)
+
+</td>
+</tr>
+</table>
+
+### 🗝️ Ключ от данжа в FunLibrary
+
+```kotlin
+val key = item(Material.TRIPWIRE_HOOK) {
+    name("<gold>Ключ от катакомб")
+    lore("<gray>Открывает ворота под старой башней")
+    pdc {
+        this[ItemKeys.FTID] = "catacombs_key"
+    }
+}
+```
