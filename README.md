@@ -1,22 +1,24 @@
-![orealis — Kotlin / Java · Minecraft](assets/terminal.png)
+![orealis — Kotlin и Java для Minecraft](assets/terminal.png)
 
-Разрабатываю инструменты для Minecraft на Kotlin и Java
+Пишу плагины для Minecraft. В **AdrenalinGUI** собираю меню из символьных раскладок, а в **FunLibrary** выношу код, который нужен сразу нескольким плагинам.
 
-```text
-stack    Kotlin · Java 21 · Gradle
-server   Paper · UniverseSpigot
-focus    API плагинов · инвентарные меню
-```
+### 🧩 Мои проекты
 
-### Проекты
+| Проект | Что внутри |
+| --- | --- |
+| [FunLibrary](https://github.com/orealizz/FunLibrary) | Конфиги, команды, базы данных, создание предметов и сущностей для Paper 26.3 |
+| [AdrenalinGUI](https://github.com/orealizz/AdrenalinGUI) | Kotlin DSL для меню на Paper 1.21.11. Именованные страницы, кэширование и обработка кликов |
 
-**[AdrenalinGUI](https://github.com/chotaktota/AdrenalinGUI)**  
-Kotlin DSL для инвентарных меню: символьные раскладки, именованные страницы, кэширование и обработчики кликов
+[Примеры FunLibrary](https://github.com/orealizz/FunLibrary/tree/master/docs) · [Документация AdrenalinGUI](https://github.com/orealizz/AdrenalinGUI/blob/main/README.ru.md) · [Скачать AdrenalinGUI](https://github.com/orealizz/AdrenalinGUI/releases)
 
-[Документация](https://github.com/chotaktota/AdrenalinGUI/blob/main/README.ru.md) · [Релизы](https://github.com/chotaktota/AdrenalinGUI/releases) · [Обсуждение ошибок](https://github.com/chotaktota/AdrenalinGUI/issues)
+### 🛠 Стек
 
-### Форки
+`Kotlin` `Java` `Paper` `Adventure` `Gradle` `Maven`
 
-[Saphire](https://github.com/chotaktota/Saphire) — форк Leaf, серверного ядра на базе Paper  
-[DeltaClient](https://github.com/chotaktota/DeltaClient) — форк CollapseLoader/DeltaClient
+<details>
+<summary>Форки</summary>
 
+- [Saphire](https://github.com/orealizz/Saphire) — форк серверного ядра Leaf
+- [DeltaClient](https://github.com/orealizz/DeltaClient) — форк CollapseLoader/DeltaClient
+
+</details>
