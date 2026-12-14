@@ -1,6 +1,6 @@
 <img src="./assets/orealizz.svg" alt="orealizz · Minecraft · Kotlin и Java" width="100%">
 
-Пишу серверные плагины для Minecraft. Люблю, когда по коду сразу видно, как будет выглядеть меню или что игрок получит в инвентарь.
+Пишу серверные плагины для Minecraft, в основном копирующие механики FunTime
 
 <table>
 <tr>
@@ -24,15 +24,3 @@
 </td>
 </tr>
 </table>
-
-### 🗝️ Ключ от данжа в FunLibrary
-
-```kotlin
-val key = item(Material.TRIPWIRE_HOOK) {
-    name("<gold>Ключ от катакомб")
-    lore("<gray>Открывает ворота под старой башней")
-    pdc {
-        this[ItemKeys.FTID] = "catacombs_key"
-    }
-}
-```
